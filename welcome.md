@@ -1,6 +1,6 @@
 # Bună dimineața, tovarășe
 
-Bun venit pe pagina de wiki a site-ului asociației.
+Bun venit pe pagina wiki-ul site-ului asociației. Recomand [secțiunea de FAQ](motivatie.md), care te va ajuta să înțelegi mai târziu modul în care [site-ul este structurat](structura-site.md).
 
 Updating will be a lot easier if you install GitHub Desktop as an application on your computer. This will make pushing changes more seamless. You can edit the files basically from whenever you want, and the whole procesual aspect of it means that you can keep your changes uncommited or private on a separate branch until it will be merged into the main site.
 

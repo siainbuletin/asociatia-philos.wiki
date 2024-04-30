@@ -17,5 +17,5 @@ Google Drive are mai puține opțiuni pentru modul în care poți alege să inte
 ## *Nu mă pricep la HTML, cum pot să ajut?*
 
 Deși site-ul este static, acesta este generat prin intermediul Jekyll, care preia documente markdown pe care le ții în folderele proiectului și le formatează în HTML și le încarcă pe internet. Tot ce trebuie să faci este să scrii documentele direct în markdown și să le încarci (în directory-ul `_posts` ca să apară ca blogpost-uri mai târziu pe site).
-
+s
 Site-ul este menit să opereze pe baza principiului „set it once and then forget it”. Atâta timp cât nu-ți dorești să faci vreo modificare la nivel structural, multe părți ale procesului de administrare vor fi automatizate.
